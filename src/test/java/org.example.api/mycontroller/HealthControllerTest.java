@@ -35,6 +35,6 @@ class HealthControllerTest {
     @Test
     void getHealth_InvalidMethod_Returns405() throws Exception {
         mockMvc.perform(post("/health"))
-                .andExpect(status().isOk());
+                .andExpect(status().isMethodNotAllowed());
     }
 }

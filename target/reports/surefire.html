@@ -69,10 +69,10 @@ function toggleDisplay(elementId) {
 <tr class="b">
 <td>2</td>
 <td>0</td>
-<td>1</td>
 <td>0</td>
-<td>50.0%</td>
-<td>1.117 s</td></tr></table><br />
+<td>0</td>
+<td>100%</td>
+<td>1.119 s</td></tr></table><br />
 <p>Note: failures are anticipated and checked for with assertions while errors are unanticipated.</p><br /></section><section><a id="Package_List"></a>
 <h2>Package List</h2>
 <p>[<a href="#Summary">Summary</a>] [<a href="#Package_List">Package List</a>] [<a href="#Test_Cases">Test Cases</a>]</p><br />
@@ -89,10 +89,10 @@ function toggleDisplay(elementId) {
 <td><a href="#org.example.api.mycontroller">org.example.api.mycontroller</a></td>
 <td>2</td>
 <td>0</td>
-<td>1</td>
 <td>0</td>
-<td>50.0%</td>
-<td>1.117 s</td></tr></table><br />
+<td>0</td>
+<td>100%</td>
+<td>1.119 s</td></tr></table><br />
 <p>Note: package statistics are not computed recursively, they only sum up all of its testsuites numbers.</p><section><a id="org.example.api.mycontroller"></a>
 <h3>org.example.api.mycontroller</h3>
 <table class="table table-striped">
@@ -106,58 +106,26 @@ function toggleDisplay(elementId) {
 <th>Success Rate</th>
 <th>Time</th></tr>
 <tr class="b">
-<td><a href="#org.example.api.mycontroller.HealthControllerTest"><img src="images/icon_warning_sml.gif" /></a></td>
+<td><a href="#org.example.api.mycontroller.HealthControllerTest"><img src="images/icon_success_sml.gif" /></a></td>
 <td><a href="#org.example.api.mycontroller.HealthControllerTest">HealthControllerTest</a></td>
 <td>2</td>
 <td>0</td>
-<td>1</td>
 <td>0</td>
-<td>50.0%</td>
-<td>1.117 s</td></tr></table></section><br /></section><section><a id="Test_Cases"></a>
+<td>0</td>
+<td>100%</td>
+<td>1.119 s</td></tr></table></section><br /></section><section><a id="Test_Cases"></a>
 <h2>Test Cases</h2>
 <p>[<a href="#Summary">Summary</a>] [<a href="#Package_List">Package List</a>] [<a href="#Test_Cases">Test Cases</a>]</p><section><a id="org.example.api.mycontroller.HealthControllerTest"></a>
 <h3>HealthControllerTest</h3>
 <table class="table table-striped">
 <tr class="a">
-<td><a href="#org.example.api.mycontroller.HealthControllerTest.getHealth_InvalidMethod_Returns405"><img src="images/icon_error_sml.gif" /></a></td>
-<td><a id="TC_org.example.api.mycontroller.HealthControllerTest.getHealth_InvalidMethod_Returns405"></a><a href="#org.example.api.mycontroller.HealthControllerTest.getHealth_InvalidMethod_Returns405">getHealth_InvalidMethod_Returns405</a>
-<div class="detailToggle" style="display:inline"><a href="javascript:toggleDisplay('org.example.api.mycontroller.HealthControllerTest.getHealth_InvalidMethod_Returns405');"><span style="display:inline;" id="org.example.api.mycontroller.HealthControllerTest.getHealth_InvalidMethod_Returns405-off"> + </span><span style="display:none;" id="org.example.api.mycontroller.HealthControllerTest.getHealth_InvalidMethod_Returns405-on"> - </span>[ Detail ]</a></div></td>
+<td><img src="images/icon_success_sml.gif" /></td>
+<td><a id="TC_org.example.api.mycontroller.HealthControllerTest.getHealth_InvalidMethod_Returns405"></a>getHealth_InvalidMethod_Returns405</td>
 <td>0.376 s</td></tr>
-<tr class="b">
-<td>-</td>
-<td>Status expected:&lt;200&gt; but was:&lt;405&gt;</td>
-<td>-</td></tr>
-<tr id="org.example.api.mycontroller.HealthControllerTest.getHealth_InvalidMethod_Returns405-failure" style="display:none;" class="a">
-<td>-</td>
-<td>
-<pre>java.lang.AssertionError: Status expected:&lt;200&gt; but was:&lt;405&gt;
-	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
-	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
-	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
-	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
-	at org.example.api.mycontroller.HealthControllerTest.getHealth_InvalidMethod_Returns405(HealthControllerTest.java:38)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-</pre></td>
-<td>-</td></tr>
 <tr class="b">
 <td><img src="images/icon_success_sml.gif" /></td>
 <td><a id="TC_org.example.api.mycontroller.HealthControllerTest.getHealth_HappyPath_Returns200AndValidJson"></a>getHealth_HappyPath_Returns200AndValidJson</td>
-<td>0.048 s</td></tr></table></section><br /></section><section><a id="Failure_Details"></a>
-<h2>Failure Details</h2>
-<p>[<a href="#Summary">Summary</a>] [<a href="#Package_List">Package List</a>] [<a href="#Test_Cases">Test Cases</a>]</p><br />
-<table class="table table-striped">
-<tr class="a">
-<td><img src="images/icon_error_sml.gif" /></td>
-<td><a id="org.example.api.mycontroller.HealthControllerTest.getHealth_InvalidMethod_Returns405"></a>getHealth_InvalidMethod_Returns405</td></tr>
-<tr class="b">
-<td>-</td>
-<td>java.lang.AssertionError: Status expected:&lt;200&gt; but was:&lt;405&gt;</td></tr>
-<tr class="a">
-<td>-</td>
-<td>
-<div id="getHealth_InvalidMethod_Returns405-failure">org.example.api.mycontroller.HealthControllerTest:38</div></td></tr></table><br /></section></section>
+<td>0.046 s</td></tr></table></section><br /></section></section>
         </main>
     </div>
     <hr/>
